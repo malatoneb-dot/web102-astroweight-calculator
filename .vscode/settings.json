@@ -1,0 +1,5 @@
+{
+    "javascript.inlayHints.functionLikeReturnTypes.enabled": false,
+    "javascript.inlayHints.parameterTypes.enabled": false,
+    "liveServer.settings.port": 5501
+}

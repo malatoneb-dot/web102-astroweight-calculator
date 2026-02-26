@@ -1,0 +1,133 @@
+body {
+  font-family: Calibri;
+  font-size: 16px;   
+  text-align: center;
+
+  background-image: url("img/star.png");
+  background-repeat: repeat;
+
+  margin: 50px;
+}
+
+h1 {
+  color: white;
+}
+
+/* calculator box */
+.calculator {
+  width: 360px;     
+  max-width: 92vw; 
+  height: 480px;    
+
+  margin: 0 auto;
+
+  background-image: url("img/bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  position: relative;
+}
+
+/* If you were on PLANET, you'd weigh... */
+.result {
+  position: absolute;
+  left: 50%;
+  top: 8%;
+  transform: translateX(-50%);
+
+  width: 68%;
+
+  text-align: center;
+  line-height: 1.2;
+
+  font-size: 16px;
+  color: black;
+
+  background: transparent;
+  border-radius: 12px;
+
+  z-index: 2;
+}
+
+/* input + dropdown */
+.calculator input,
+.calculator select {
+  position: absolute;
+
+  top: 22.5%;
+  height: 22px;
+  width: 30%;
+
+  font-size: 14px;
+  padding: 4px 6px;
+
+  border-radius: 8px;
+  border: none;
+
+  background: transparent;
+  color: black;
+  outline: none;
+}
+
+/* dropdown */
+.calculator select {
+  left: 15%;
+  height: 32px;
+}
+
+/* input */
+.calculator input {
+  left: 70%;
+  transform: translateX(-50%);
+}
+
+/* calculate BUTTON */
+#calculate-button {
+  position: absolute;
+
+  left: 50%;
+  top: 70%;
+  transform: translateX(-50%);
+
+  width: 70%;
+  height: 42px;
+
+  border-radius: 1000px;
+  border: 1px solid black;
+
+  background: rgba(255,255,255,0.2);
+  color: black;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  z-index: 1;
+}
+
+#calculate-button:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+#calculate-button:active {
+  transform: translateX(-50%) translateY(1px);
+  background: rgba(255,255,255,0.35);
+}
+
+/* astronaut image */
+#astronaut {
+  position: absolute;
+
+  left: 72.5%;
+  top: 55%;
+
+  width: 40px;
+  height: auto;
+
+  transition: left 0.2s, top 0.2s;
+
+  z-index: 5;
+
+  pointer-events: none;
+}
